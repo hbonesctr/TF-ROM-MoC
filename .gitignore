@@ -15,3 +15,11 @@
 *.pem
 *.key
 .DS_Store
+
+# No compiled ROM or binary patch distribution
+*.bps
+*.ips
+*.ups
+*.xdelta
+*.o
+*.obj

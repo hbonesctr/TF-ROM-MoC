@@ -4,7 +4,7 @@ An unofficial fan-made enhancement project for the 1986 Famicom game *Transforme
 
 ## Release status
 
-**In preparation.** No downloadable patch or ROM has been published yet. This repository is the public distribution and support location.
+**In preparation.** The intended release is a locally assembled source-based build, following the original ROM-study workflow. No ROM or binary patch is distributed. The build source and required assets are not yet available in this repository.
 
 ## Project highlights
 
@@ -18,7 +18,7 @@ Features are described as development goals and implemented changes; the exact s
 
 ## Getting started
 
-When a verified release is available, obtain the patch from the [Releases page](https://github.com/hbonesctr/TF-ROM-Fixed/releases) and apply it to your own legally obtained, compatible original game ROM. See [installation guidance](docs/INSTALL.md). No original or modified ROM is distributed here.
+Once an approved source release is available, install the [cc65 toolchain](https://cc65.github.io/) and assemble the game locally using `cl65 -C nes_mmc3.cfg -o tfrr.nes tfrr.s` from the release source directory. See [build guidance](docs/INSTALL.md) for prerequisites and verification. Any required original game data must be obtained lawfully and prepared locally according to the release instructions. No original or modified ROM is distributed here.
 
 ## Credits and rights
 
