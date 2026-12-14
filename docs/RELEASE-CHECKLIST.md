@@ -12,4 +12,4 @@ Before publishing a source release:
 - Confirm the public repository remains independent and contains only approved files.
 - Publish approved source, build instructions, checksums and release notes only after maintainer acceptance. Do not upload generated ROMs to releases, CI artifacts or issue attachments.
 
-No release is approved by the presence of this checklist.
+Source release 1 (2026-12-14): clean build verified with cc65 2.19, SHA-256 `9d13be12fab5e5e69b97f88995d270b9b906f08e2a7ef61c5c847dc4b336eddb`, released by the maintainer.

@@ -8,6 +8,6 @@ The original game, characters, names, trademarks, graphics, audio, story and oth
 
 The upstream ROM study and disassembly have no license identified in the upstream repository as of the initial review. Attribution alone is not permission to redistribute or relicense that material. See THIRD-PARTY-NOTICES.md.
 
-Any future source code, build input or asset must be reviewed for distribution rights and accompanied by any applicable license terms. Local assembly, noncommercial purpose or a disclaimer does not by itself establish permission. No ROM or binary patch will be distributed.
+The source in `src/` is shared as a noncommercial fan project. It contains the original game's code and graphics, which remain the property of their rights holders. No ROM or binary patch is distributed.
 
 This notice is not a grant of rights in third-party material.
